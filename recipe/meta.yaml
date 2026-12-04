@@ -1,4 +1,4 @@
-{% set version = "1.45.3" %}
+{% set version = "1.46.0" %}
 
 package:
   name: opentelemetry-api
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/o/opentelemetry-api/opentelemetry_api-{{ version }}.tar.gz
-  sha256: 3b8b2769fffe5118a310c93639da9c02cbbcfde488866c721b0e7bc0d67a4ab5
+  sha256: 025be7226aaeb4dec00dcfd21d63fd6a71741482a53ebd730e023b5883527f36
 
 build:
   noarch: python
@@ -21,6 +21,7 @@ requirements:
   run:
     - python >={{ python_min }}
     - typing-extensions >=4.5.0
+    # - typing_extensions >=4.5.0
     # - typing_extensions >=4.5.0
     # - typing_extensions >=4.5.0
     # - typing_extensions >=4.5.0
